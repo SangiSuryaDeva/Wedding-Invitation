@@ -4,29 +4,41 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Bairapaka Sony &amp; Sangi Surya Deva — Wedding Invitation · 11 Dec 2026</title>
+  <meta name="description" content="With the grace of God, the Bairapaka &amp; Sangi families warmly invite you to the wedding of Bairapaka Sony &amp; Sangi Surya Deva on Friday, 11 Dec 2026 at 11:30 AM, Sai Ram Convention, Jangaon." />
   <meta name="theme-color" content="#702d3d" />
+
+  <!-- Social / WhatsApp Link Preview Thumbnail -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wedding-invitation.websitesdeveloper6.workers.dev/" />
+  <meta property="og:title" content="You Are Cordially Invited — Sony &amp; Surya Deva" />
+  <meta property="og:description" content="Join our families on Friday, 11 December 2026 at 11:30 AM · Sai Ram Convention, Jangaon." />
+  <meta property="og:image" content="https://wedding-invitation.websitesdeveloper6.workers.dev/assets/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="You Are Cordially Invited — Sony &amp; Surya Deva" />
+  <meta name="twitter:description" content="Join our families on Friday, 11 December 2026 at 11:30 AM · Sai Ram Convention, Jangaon." />
+  <meta name="twitter:image" content="https://wedding-invitation.websitesdeveloper6.workers.dev/assets/og-preview.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --wine: #702d3d;
-      --ink: #644b42;
-      --gold: #b48b53;
+      --wine: #6b2434;
+      --ink: #4e3730;
+      --gold: #a97f45;
       --ivory: #f9f3eb;
       --line: #cfb389;
-      --blush: #ead5cf;
-      --pearl-white: #fff;
       --pearl-ivory: #fbf2e8;
       --pearl-champagne: #f6e9dd;
       --pearl-rose: #f4e3df;
       --pearl-cream: #fff9f3;
-      --pearl-copy: #623b33;
+      --pearl-copy: #4e2f29;
 
       --f-script: 'Alex Brush', 'Brush Script MT', cursive;
-      --f-heading: 'Cormorant Garamond', Georgia, serif;
-      --f-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      --f-display: 'Cormorant Garamond', Georgia, serif;
       --f-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
     }
 
@@ -36,7 +48,7 @@
       margin: 0;
       background: var(--pearl-cream);
       color: var(--ink);
-      font: 15px/1.65 var(--f-display);
+      font: 500 16px/1.6 var(--f-display);
       -webkit-font-smoothing: antialiased;
     }
     h1, h2, h3, p { margin: 0; }
@@ -66,7 +78,7 @@
       position: fixed;
       width: 14px; height: 14px; margin: -7px 0 0 -7px;
       border-radius: 50%;
-      border: 1.3px solid rgba(180, 139, 83, 0.85);
+      border: 1.4px solid rgba(180, 139, 83, 0.85);
       box-shadow: 0 0 12px rgba(207, 179, 137, 0.5);
       pointer-events: none; z-index: 95;
       animation: tapExpand 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -91,7 +103,7 @@
       background: #f2ece3;
       overflow: hidden;
       cursor: pointer;
-      transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1), transform 1.1s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.95s ease;
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s ease;
     }
     .envelope-overlay.done {
       opacity: 0;
@@ -107,61 +119,51 @@
       height: 100%;
       object-fit: cover;
       object-position: center center;
-      transition: transform 3.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
+      transition: transform 3.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .envelope-overlay.playing .seal-video {
-      transform: scale(1.07);
-    }
+    .envelope-overlay.playing .seal-video { transform: scale(1.07); }
 
-    /* Fallback golden shimmer sweep during opening */
     .envelope-bloom {
       position: absolute;
       inset: 0;
       pointer-events: none;
       z-index: 3;
-      background: radial-gradient(circle at 50% 50%, rgba(255, 248, 232, 0.92) 0%, rgba(246, 226, 192, 0.45) 45%, transparent 72%);
+      background: radial-gradient(circle at 50% 50%, rgba(255, 248, 232, 0.94) 0%, rgba(246, 226, 192, 0.48) 45%, transparent 72%);
       opacity: 0;
       transform: scale(0.5);
-      transition: opacity 0.9s ease, transform 1.1s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: opacity 0.75s ease, transform 0.95s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .envelope-overlay.blooming .envelope-bloom {
-      opacity: 1;
-      transform: scale(1.45);
-    }
+    .envelope-overlay.blooming .envelope-bloom { opacity: 1; transform: scale(1.45); }
 
     .env-top-text {
       position: absolute;
-      top: clamp(54px, 11dvh, 94px);
+      top: clamp(50px, 10dvh, 88px);
       left: 50%;
       transform: translateX(-50%);
-      width: 82%;
+      width: 86%;
       text-align: center;
       z-index: 4;
       pointer-events: none;
       transition: opacity 0.45s ease, transform 0.55s ease;
     }
-    .envelope-overlay.playing .env-top-text {
-      opacity: 0;
-      transform: translateX(-50%) translateY(-14px);
-    }
+    .envelope-overlay.playing .env-top-text { opacity: 0; transform: translateX(-50%) translateY(-14px); }
 
     .env-kicker {
-      font: 500 8px/1.6 var(--f-sans);
-      letter-spacing: 2.8px;
+      font: 600 9.5px/1.6 var(--f-sans);
+      letter-spacing: 2.6px;
       text-transform: uppercase;
-      color: #8f6b43;
-      margin-bottom: 5px;
+      color: #855f37;
+      margin-bottom: 4px;
     }
     .env-title {
-      font: 500 clamp(26px, 7vw, 33px)/1.18 var(--f-heading);
-      letter-spacing: 0.03em;
-      color: #6d2536;
-      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+      font: 400 clamp(34px, 9.2vw, 44px)/1.08 var(--f-script);
+      color: #6b2434;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
     }
     .env-couple {
-      font: italic 14.5px/1.4 var(--f-display);
-      color: #5d433a;
-      margin-top: 5px;
+      font: italic 500 16px/1.4 var(--f-display);
+      color: #4f372f;
+      margin-top: 4px;
     }
 
     .env-bottom-text {
@@ -169,23 +171,20 @@
       bottom: clamp(74px, 14dvh, 118px);
       left: 50%;
       transform: translateX(-50%);
-      width: 80%;
+      width: 84%;
       text-align: center;
       z-index: 4;
       pointer-events: none;
       transition: opacity 0.45s ease, transform 0.55s ease;
     }
-    .envelope-overlay.playing .env-bottom-text {
-      opacity: 0;
-      transform: translateX(-50%) translateY(10px);
-    }
-    .env-date-line { font: italic 14px/1.4 var(--f-display); color: #644b42; }
+    .envelope-overlay.playing .env-bottom-text { opacity: 0; transform: translateX(-50%) translateY(10px); }
+    .env-date-line { font: italic 500 15.5px/1.4 var(--f-display); color: #543b32; }
     .env-venue-hint {
-      font: 500 7.5px/1.6 var(--f-sans);
-      letter-spacing: 2.2px;
+      font: 600 9px/1.6 var(--f-sans);
+      letter-spacing: 2px;
       text-transform: uppercase;
-      color: #8e6c49;
-      margin-top: 4px;
+      color: #855f37;
+      margin-top: 3px;
     }
 
     .tap-open-pill {
@@ -194,13 +193,13 @@
       left: 50%;
       transform: translateX(-50%);
       z-index: 5;
-      border: 1px solid rgba(180, 139, 83, 0.35);
-      background: #fffaf1eb;
+      border: 1px solid rgba(180, 139, 83, 0.42);
+      background: #fffaf1f0;
       color: #4e3b28;
       border-radius: 30px;
       padding: 10px 24px;
-      font: 500 0.82rem/1.2 var(--f-sans);
-      letter-spacing: 3px;
+      font: 600 11px/1.2 var(--f-sans);
+      letter-spacing: 2.8px;
       text-transform: uppercase;
       box-shadow: 0 8px 22px rgba(78, 59, 40, 0.14);
       animation: pulsePill 2.5s ease-in-out infinite;
@@ -208,7 +207,7 @@
     }
     .envelope-overlay.playing .tap-open-pill { opacity: 0; }
     @keyframes pulsePill {
-      0%, 100% { transform: translateX(-50%) scale(0.95); opacity: 0.72; }
+      0%, 100% { transform: translateX(-50%) scale(0.96); opacity: 0.78; }
       50%      { transform: translateX(-50%) scale(1); opacity: 1; }
     }
 
@@ -244,24 +243,29 @@
     }
 
     /* =====================================================
-       SHARED TYPOGRAPHY & REVEAL
+       SHARED TYPOGRAPHY — CURSIVE HEADINGS & ELDER-READABLE BODY
     ===================================================== */
     .section {
       position: relative;
-      padding: 40px 26px;
+      padding: 36px 10px;
       text-align: center;
     }
     h2 {
-      font: 500 clamp(27px, 7.4vw, 34px)/1.18 var(--f-heading);
-      letter-spacing: 0.03em;
+      font: 400 clamp(34px, 9.2vw, 44px)/1.12 var(--f-script);
       color: var(--wine);
-      margin: 8px 0 16px;
+      margin: 6px 0 14px;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+    }
+    h2.venue-heading {
+      font: 600 clamp(27px, 7.2vw, 34px)/1.18 var(--f-display);
+      letter-spacing: 0.02em;
+      color: var(--wine);
     }
     .eyebrow {
-      font: 500 8.5px/1.9 var(--f-sans);
-      letter-spacing: 2.3px;
+      font: 600 9.5px/1.8 var(--f-sans);
+      letter-spacing: 2.1px;
       text-transform: uppercase;
-      color: #8d6a4a;
+      color: #855f37;
     }
     .reveal {
       opacity: 0;
@@ -271,7 +275,7 @@
     .reveal.visible { opacity: 1; transform: none; }
 
     /* =====================================================
-       1. HERO SECTION & STAGGERED ENTRANCE CHOREOGRAPHY
+       1. HERO SECTION — BG PRESENT AT 0ms + LINE-BY-LINE REVEAL
     ===================================================== */
     .hero {
       position: relative;
@@ -281,9 +285,10 @@
       display: grid;
       place-items: center;
       background: var(--pearl-cream);
-      padding: max(calc(var(--pearl-page) * .38), env(safe-area-inset-top)) 8px max(calc(var(--pearl-page) * .38), env(safe-area-inset-bottom));
+      padding: max(calc(var(--pearl-page) * .36), env(safe-area-inset-top)) 8px max(calc(var(--pearl-page) * .36), env(safe-area-inset-bottom));
       text-align: center;
     }
+    /* Background floral arch is ALWAYS visible from frame 0 */
     .hero::before {
       content: '';
       position: absolute;
@@ -294,13 +299,8 @@
       border-image: url('assets/pearl-floral-frame.webp') 313 220 343 220 fill / calc(var(--pearl-page) * .542) calc(var(--pearl-page) * .3826) calc(var(--pearl-page) * .595);
       -webkit-mask-image: linear-gradient(#000 calc(100% - 34px), transparent);
       mask-image: linear-gradient(#000 calc(100% - 34px), transparent);
-      transform: scale(1.05);
-      opacity: 0.45;
-      transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.1s ease;
-    }
-    body.invite-revealed .hero::before {
-      transform: scale(1);
       opacity: 1;
+      transform: scale(1);
     }
 
     .hero-petal-light {
@@ -313,32 +313,75 @@
 
     .hero-content {
       position: relative;
-      width: min(78%, 340px);
-      padding: 16px 8px;
+      width: min(82%, 356px);
+      padding: 14px 6px;
       z-index: 1;
-      background: radial-gradient(ellipse, #fff6eb99, transparent 72%);
+      background: radial-gradient(ellipse, #fff6ebb0, transparent 74%);
     }
 
-    .hero-anim {
+    /* Line-by-line stylish entrance animations triggered after opening */
+    .line-crest {
       opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.85s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: scale(0.55) translateY(8px);
+      transition: opacity 0.65s ease 0.15s, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
     }
-    body.invite-revealed .hero-anim { opacity: 1; transform: translateY(0); }
-    body.invite-revealed .ha-1 { transition-delay: 0.12s; }
-    body.invite-revealed .ha-2 { transition-delay: 0.28s; }
-    body.invite-revealed .ha-3 { transition-delay: 0.46s; }
-    body.invite-revealed .ha-4 { transition-delay: 0.64s; }
-    body.invite-revealed .ha-5 { transition-delay: 0.82s; }
+    .line-honour {
+      opacity: 0;
+      clip-path: inset(0 50% 0 50%);
+      letter-spacing: 3.4px;
+      transition: opacity 0.6s ease 0.55s, clip-path 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.55s, letter-spacing 0.95s ease 0.55s;
+    }
+    .line-bride {
+      opacity: 0;
+      clip-path: inset(0 100% 0 0);
+      filter: blur(4px);
+      transform: translateX(-8px);
+      transition: opacity 0.7s ease 1.05s, clip-path 0.95s cubic-bezier(0.22, 1, 0.36, 1) 1.05s, filter 0.75s ease 1.05s, transform 0.9s ease 1.05s;
+    }
+    .line-amp {
+      opacity: 0;
+      transform: scale(0.45);
+      transition: opacity 0.5s ease 1.5s, transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) 1.5s;
+    }
+    .line-groom {
+      opacity: 0;
+      clip-path: inset(0 100% 0 0);
+      filter: blur(4px);
+      transform: translateX(-8px);
+      transition: opacity 0.7s ease 1.78s, clip-path 0.95s cubic-bezier(0.22, 1, 0.36, 1) 1.78s, filter 0.75s ease 1.78s, transform 0.9s ease 1.78s;
+    }
+    .line-bless {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.75s ease 2.3s, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 2.3s;
+    }
+    .line-date {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.7s ease 2.7s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 2.7s;
+    }
+    .line-scroll {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.7s ease 3.05s, transform 0.8s ease 3.05s;
+    }
+
+    body.invite-revealed .line-crest { opacity: 1; transform: scale(1) translateY(0); }
+    body.invite-revealed .line-honour { opacity: 1; clip-path: inset(0 0 0 0); letter-spacing: 1.8px; }
+    body.invite-revealed .line-bride,
+    body.invite-revealed .line-groom { opacity: 1; clip-path: inset(0 0 0 0); filter: blur(0); transform: translateX(0); }
+    body.invite-revealed .line-amp { opacity: 1; transform: scale(1); }
+    body.invite-revealed .line-bless,
+    body.invite-revealed .line-date,
+    body.invite-revealed .line-scroll { opacity: 1; transform: translateY(0); }
 
     .hero .eyebrow {
-      font-size: clamp(8px, 2.35vw, 10px);
-      letter-spacing: 1.8px;
-      margin-bottom: clamp(10px, 2.2vh, 18px);
+      font-size: clamp(9.5px, 2.7vw, 11.5px);
+      margin-bottom: clamp(10px, 2vh, 16px);
     }
     .hero h1 {
-      font: 400 clamp(35px, min(10.6vw, 6.8vh), 50px)/1.28 var(--f-script);
-      color: #6d2536;
+      font: 400 clamp(36px, min(11vw, 7vh), 52px)/1.25 var(--f-script);
+      color: #6b2434;
       text-shadow: 0 1px #fff;
     }
     .hero h1 span { display: block; }
@@ -346,42 +389,37 @@
     .hero h1 .groom-given { line-height: 1.18; }
     .hero h1 i {
       display: block;
-      font: 400 clamp(22px, 4.1vh, 30px)/1.35 var(--f-script);
+      font: 400 clamp(24px, 4.4vh, 32px)/1.35 var(--f-script);
       color: #a78054;
       margin: 2px 0;
     }
     .hero-invite {
-      font-size: clamp(12.5px, 3.3vw, 15px);
-      font-style: italic;
-      margin: clamp(10px, 2vh, 18px) 0 clamp(8px, 1.4vh, 12px);
+      font: italic 500 clamp(15.5px, 4.2vw, 18px)/1.45 var(--f-display);
+      color: var(--pearl-copy);
+      margin: clamp(10px, 2vh, 16px) 0 clamp(8px, 1.4vh, 12px);
     }
     .hero .date {
-      font: 500 clamp(17px, 5vw, 22px)/1.3 var(--f-display);
-      letter-spacing: 1.6px;
+      font: 600 clamp(19px, 5.4vw, 24px)/1.3 var(--f-display);
+      letter-spacing: 1.4px;
       color: var(--wine);
     }
     .hero .location {
-      font: 500 clamp(8px, 2.3vw, 10px)/1.6 var(--f-sans);
+      font: 600 clamp(9.5px, 2.6vw, 11px)/1.6 var(--f-sans);
       letter-spacing: 2px;
       text-transform: uppercase;
-      margin-top: 6px;
-      color: #7c5f4c;
+      margin-top: 5px;
+      color: #705044;
     }
     .scroll-cue {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      text-decoration: none;
-      margin-top: 14px;
-      color: var(--wine);
+      display: inline-flex; flex-direction: column; align-items: center;
+      text-decoration: none; margin-top: 12px; color: var(--wine);
       animation: cue 3s ease-in-out infinite;
     }
     .scroll-cue-label {
-      font: 500 7.5px/1.4 var(--f-sans);
+      font: 600 8.5px/1.4 var(--f-sans);
       letter-spacing: 2.2px;
       text-transform: uppercase;
-      color: #8d6a4a;
-      margin-bottom: 1px;
+      color: #855f37;
     }
     .scroll-cue-arrow { font: 24px/0.9 Georgia; }
     @keyframes cue { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
@@ -393,13 +431,13 @@
       background:
         radial-gradient(ellipse at 50% 25%, #fffcf7 0, transparent 60%),
         linear-gradient(180deg, var(--pearl-cream), #f8ece3 52%, var(--pearl-cream));
-      padding: 34px 24px 28px;
+      padding: 34px 10px 28px;
     }
     .scratch-card-frame {
       position: relative;
-      max-width: 320px;
-      margin: 14px auto 16px;
-      padding: 18px 16px;
+      max-width: 360px;
+      margin: 12px auto 8px;
+      padding: 18px 14px;
       border-radius: 18px;
       background: #fff9f2;
       border: 1px solid var(--gold);
@@ -409,8 +447,8 @@
     }
     .scratch-box {
       position: relative;
-      width: 248px;
-      height: 124px;
+      width: 268px;
+      height: 128px;
       margin: 8px auto 0;
       border-radius: 14px;
       overflow: hidden;
@@ -422,67 +460,33 @@
       justify-content: center;
       user-select: none;
     }
-    .scratch-under-date {
-      font: 500 22px/1.2 var(--f-display);
-      color: var(--wine);
-    }
+    .scratch-under-date { font: 600 23px/1.2 var(--f-display); color: var(--wine); }
     .scratch-under-time {
-      font: 500 9.5px/1.6 var(--f-sans);
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-      color: #8c6638;
-      margin-top: 2px;
+      font: 600 10px/1.6 var(--f-sans);
+      letter-spacing: 1.5px; text-transform: uppercase; color: #855f37; margin-top: 2px;
     }
-    .scratch-under-place {
-      font: italic 12.5px/1.4 var(--f-display);
-      color: var(--ink);
-    }
+    .scratch-under-place { font: italic 500 14px/1.4 var(--f-display); color: var(--ink); }
     #scratchCanvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      cursor: grab;
-      touch-action: none;
-      transition: opacity 0.6s ease;
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      cursor: grab; touch-action: none; transition: opacity 0.6s ease;
     }
     #scratchCanvas.cleared { opacity: 0; pointer-events: none; }
 
     .scratch-actions {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 14px;
+      display: flex; align-items: center; justify-content: center;
+      gap: 12px; flex-wrap: wrap; margin-top: 14px;
     }
     .calendar-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      min-height: 40px;
-      padding: 8px 20px;
-      border-radius: 24px;
-      border: 1px solid #753b49;
-      background: #753b49;
-      color: #fff;
-      font: 500 9.5px/1.3 var(--f-sans);
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 42px; padding: 8px 22px; border-radius: 24px;
+      border: 1px solid #753b49; background: #753b49; color: #fff;
+      font: 600 10.5px/1.3 var(--f-sans); letter-spacing: 1.4px; text-transform: uppercase;
       box-shadow: 0 6px 16px rgba(117, 59, 73, 0.22);
-      transition: transform 0.2s ease, background 0.2s ease;
     }
-    .calendar-btn:active { transform: scale(0.96); }
     .reveal-fallback-btn {
-      background: transparent;
-      border: 0;
-      border-bottom: 1px solid #ba966d;
-      padding: 4px 2px;
-      font: 500 8.5px/1.5 var(--f-sans);
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
-      color: var(--ink);
+      background: transparent; border: 0; border-bottom: 1px solid #ba966d;
+      padding: 4px 2px; font: 600 9.5px/1.5 var(--f-sans);
+      letter-spacing: 1.3px; text-transform: uppercase; color: var(--ink);
     }
 
     /* =====================================================
@@ -492,21 +496,17 @@
       background:
         radial-gradient(ellipse at 50% 12%, #fffcf7 0, transparent 48%),
         linear-gradient(180deg, var(--pearl-cream), var(--pearl-rose) 52%, var(--pearl-cream));
-      padding: 28px 12px 34px;
+      padding: 28px 10px 32px;
     }
     .hourglass-art {
-      position: relative;
-      width: 112px;
-      aspect-ratio: 360 / 540;
-      margin: 0 auto 10px;
+      position: relative; width: 112px; aspect-ratio: 360 / 540; margin: 0 auto 8px;
     }
     .ornate-hourglass { width: 100%; height: 100%; display: block; object-fit: contain; }
     .sand-motion { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     .sand-trail { fill: none; stroke: #ad6c2f; stroke-width: 4; opacity: .65; }
     .sand-grains {
       fill: none; stroke: #ad6c2f; stroke-width: 8; stroke-linecap: round;
-      stroke-dasharray: 2 16 3 24 1 20;
-      animation: sand-fall 1.15s linear infinite;
+      stroke-dasharray: 2 16 3 24 1 20; animation: sand-fall 1.15s linear infinite;
     }
     .sand-grains-light { stroke: #fff9de; stroke-width: 10; stroke-dasharray: 4 19 2 21 1 19; animation-delay: -.56s; }
     .sand-arrival { fill: #ffeeb1; animation: sand-glimmer 1.2s ease-in-out infinite; }
@@ -514,246 +514,191 @@
     @keyframes sand-glimmer { 0%, 100% { opacity: .15; } 55% { opacity: .8; } }
 
     .countdown .timer {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      display: grid; grid-template-columns: repeat(4, 1fr);
       background: url('assets/countdown-gold-frame.webp') center / 100% 100% no-repeat;
       aspect-ratio: 1024 / 342;
-      margin: 14px auto 6px;
-      width: 100%;
-      padding: 10% 12%;
-      align-items: center;
+      margin: 12px auto 6px; width: 100%; padding: 10% 12%; align-items: center;
       mix-blend-mode: multiply;
     }
     .countdown .timer b {
-      font: 500 24px/1.15 var(--f-display);
-      color: #762d40;
-      font-variant-numeric: tabular-nums;
-      display: block;
+      font: 600 25px/1.15 var(--f-display); color: #762d40;
+      font-variant-numeric: tabular-nums; display: block;
     }
     .countdown .timer span {
-      display: block;
-      font: 500 clamp(6px, 1.85vw, 8px)/1.9 var(--f-sans);
-      letter-spacing: 0.75px;
-      text-transform: uppercase;
-      color: #604a32;
+      display: block; font: 600 clamp(7.5px, 2vw, 9px)/1.8 var(--f-sans);
+      letter-spacing: 0.7px; text-transform: uppercase; color: #543e29;
     }
 
     /* =====================================================
-       4. WELCOME SECTION — SYMMETRICALLY CENTERED INSIDE ARCH
+       4. WELCOME SECTION — SYMMETRICALLY CENTERED & ELDER-READABLE
     ===================================================== */
-    .reference-welcome {
-      background: var(--pearl-cream);
-      padding: 0;
-    }
+    .reference-welcome { background: var(--pearl-cream); padding: 0; }
     .reference-welcome .welcome-arch {
-      position: relative;
-      isolation: isolate;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+      position: relative; isolation: isolate;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
       min-height: calc(var(--pearl-page) * 1.376);
       padding: calc(var(--pearl-page) * .39) clamp(58px, 18.5%, 88px) calc(var(--pearl-page) * .39);
-      line-height: 1.5;
-      color: #651e2b;
-      text-align: center;
+      color: #5b1d2a; text-align: center;
     }
     .reference-welcome .welcome-arch::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
+      content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
       border: 0 solid transparent;
       border-image: url('assets/welcome-bloom-35.webp') 341 279 271 279 fill / calc(var(--pearl-page) * .4584) calc(var(--pearl-page) * .3751) calc(var(--pearl-page) * .3648);
       -webkit-mask-image: linear-gradient(transparent, #000 18px, #000 calc(100% - 28px), transparent);
       mask-image: linear-gradient(transparent, #000 18px, #000 calc(100% - 28px), transparent);
     }
     .reference-welcome .welcome-arch > * {
-      width: 100%;
-      max-width: 265px;
-      margin-left: auto;
-      margin-right: auto;
-      text-align: center;
+      width: 100%; max-width: 268px; margin-left: auto; margin-right: auto; text-align: center;
     }
     .reference-welcome .welcome-arch > h2 {
-      font: 500 clamp(25px, 6.8vw, 31px)/1.12 var(--f-heading);
-      letter-spacing: 0.03em;
-      margin: 0 0 4px;
-      color: #691e2e;
+      font: 400 clamp(32px, 8.6vw, 40px)/1.08 var(--f-script);
+      margin: 0 0 2px; color: #691e2e;
     }
     .reference-welcome .together {
-      font: 550 clamp(7.5px, 2.2vw, 9.5px)/1.5 var(--f-sans);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #7c5048;
+      font: 600 clamp(8px, 2.3vw, 10px)/1.5 var(--f-sans);
+      letter-spacing: 0.1em; text-transform: uppercase; color: #7c5048;
     }
     .reference-welcome .welcome-couple {
-      font: 400 clamp(25px, 7vw, 33px)/1.25 var(--f-script);
-      color: #691e2e;
-      margin: 6px auto 6px;
+      font: 400 clamp(27px, 7.4vw, 35px)/1.2 var(--f-script);
+      color: #691e2e; margin: 4px auto;
     }
     .welcome-rule {
       display: flex; align-items: center; gap: .55em;
-      max-width: 150px !important; margin: 6px auto 8px; color: #af773d;
+      max-width: 145px !important; margin: 5px auto 7px; color: #af773d;
     }
-    .welcome-rule::before, .welcome-rule::after {
-      content: ''; height: 1px; flex: 1;
-      background: linear-gradient(90deg, transparent, #b17b3e);
-    }
+    .welcome-rule::before, .welcome-rule::after { content: ''; height: 1px; flex: 1; background: linear-gradient(90deg, transparent, #b17b3e); }
     .welcome-rule::after { transform: scaleX(-1); }
-    .welcome-rule span {
-      width: 7px; height: 7px; transform: rotate(45deg);
-      border: 1px solid currentColor; box-shadow: inset 0 0 0 1px #fbf1dd; background: #c79758;
-    }
+    .welcome-rule span { width: 7px; height: 7px; transform: rotate(45deg); border: 1px solid currentColor; box-shadow: inset 0 0 0 1px #fbf1dd; background: #c79758; }
+
     .welcome-intro-italic {
-      font-style: italic;
-      font-size: clamp(11.5px, 3vw, 13px);
-      line-height: 1.45;
-      margin: 0 auto 8px;
-      color: #612832;
+      font: italic 500 clamp(13px, 3.4vw, 15px)/1.4 var(--f-display);
+      margin: 0 auto 7px; color: #54222b;
     }
     .family-names {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin: 6px auto 8px;
-      padding: 4px 0;
-      font-size: clamp(10px, 2.6vw, 12px);
-      line-height: 1.4;
-      color: #682832;
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px; margin: 4px auto 7px; padding: 3px 0;
+      font: 500 clamp(11.5px, 3vw, 13.5px)/1.38 var(--f-display);
+      color: #5b1d2a;
     }
     .family-names b { font-weight: 600; display: block; margin-bottom: 1px; }
     .welcome-message {
-      font: italic clamp(11px, 2.85vw, 12.6px)/1.48 var(--f-display);
-      color: #612832;
-      margin: 0 auto;
+      font: italic 500 clamp(12.5px, 3.3vw, 14.5px)/1.45 var(--f-display);
+      color: #54222b; margin: 0 auto;
     }
 
     /* =====================================================
-       5. WEDDING DAY — CHRISTIAN OLIVE/DOVE RIBBON TIMELINE (NO ALCOHOL)
+       5. WEDDING DAY — CHRISTIAN FLORAL RIBBON TIMELINE (CLEAR OF BOUQUET)
     ===================================================== */
     .timeline.section {
       background: linear-gradient(var(--pearl-cream), var(--pearl-champagne) 28%, var(--pearl-ivory) 90%, var(--pearl-cream));
-      padding: 26px 18px 14px;
+      padding: 26px 10px 16px;
     }
     .ribbon-schedule {
-      position: relative;
-      isolation: isolate;
+      position: relative; isolation: isolate;
       background: url('assets/christian-timeline-ribbon.jpg') center / 100% 100% no-repeat;
       mix-blend-mode: multiply;
-      margin: 6px -18px 0;
-      padding: 138px 18px 158px;
+      margin: 6px -10px 0;
+      padding: 130px 10px 215px;
       overflow: hidden;
     }
     .ribbon-schedule::after {
-      content: '';
-      position: absolute; z-index: 0; inset: 0; pointer-events: none;
+      content: ''; position: absolute; z-index: 0; inset: 0; pointer-events: none;
       background: linear-gradient(180deg, var(--pearl-cream), transparent 7%, transparent 93%, var(--pearl-cream));
     }
     .ribbon-schedule > h2 {
-      position: absolute;
-      top: 10px; left: 4%; width: 92%;
-      margin: 0;
-      line-height: 1.1; text-align: center; z-index: 2;
+      position: absolute; top: 8px; left: 4%; width: 92%;
+      margin: 0; text-align: center; z-index: 2;
     }
-    .ribbon-glint {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      pointer-events: none; z-index: 1;
-    }
-    .ribbon-spark {
-      fill: #fff7dd;
-      stroke: #c79a4b;
-      stroke-width: 0.8;
-      opacity: 0;
-      animation: ribbonSpark 3.4s ease-in-out infinite;
-    }
+    .ribbon-glint { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+    .ribbon-spark { fill: #fff7dd; stroke: #c79a4b; stroke-width: 0.8; opacity: 0; animation: ribbonSpark 3.4s ease-in-out infinite; }
     .ribbon-spark.s2 { animation-delay: 1.1s; }
     .ribbon-spark.s3 { animation-delay: 2.2s; }
-    @keyframes ribbonSpark {
-      0%, 100% { opacity: 0; transform: scale(0.6); }
-      50% { opacity: 0.85; transform: scale(1.15); }
-    }
+    @keyframes ribbonSpark { 0%, 100% { opacity: 0; transform: scale(0.6); } 50% { opacity: 0.85; transform: scale(1.15); } }
 
     .ribbon-schedule > ol {
-      position: relative; z-index: 2;
-      list-style: none; margin: 0; padding: 0;
+      position: relative; z-index: 2; list-style: none; margin: 0; padding: 0;
     }
     .timeline li {
-      width: 39%;
-      min-height: 144px;
-      padding: 4px 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 3px;
-      position: relative;
-      overflow-wrap: anywhere;
+      width: 43%;
+      min-height: 132px;
+      padding: 4px 2px;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      gap: 3px; position: relative; overflow-wrap: anywhere;
     }
     .timeline li:nth-child(even) { margin-left: auto; }
-    .timeline li + li { margin-top: -18px; }
+    .timeline li + li { margin-top: -10px; }
     .timeline li::after {
-      content: ''; position: absolute;
-      width: 14px; height: 1px; background: #bd7b32;
-      right: -14px; top: 72px;
+      content: ''; position: absolute; width: 12px; height: 1px; background: #bd7b32;
+      right: -12px; top: 68px;
     }
-    .timeline li:nth-child(even)::after { left: -14px; right: auto; }
+    .timeline li:nth-child(even)::after { left: -12px; right: auto; }
 
     .timeline li .event-art { width: 32px; height: 32px; color: #986738; fill: none; }
-    .timeline time { font: 600 11px/1.4 var(--f-display); color: #765023; letter-spacing: .5px; }
+    .timeline time { font: 600 12.5px/1.35 var(--f-display); color: #704920; letter-spacing: .4px; }
     .timeline li h3 {
-      font: 500 clamp(18px, 4.8vw, 22px)/1.18 var(--f-heading);
-      color: #801e32;
-      margin: 2px 0;
+      font: 400 clamp(23px, 6.2vw, 29px)/1.12 var(--f-script);
+      color: #801e32; margin: 2px 0;
     }
-    .timeline li p { font-size: 11px; line-height: 1.45; color: var(--ink); }
+    .timeline li p { font: 500 13.5px/1.42 var(--f-display); color: var(--ink); }
     .timeline li .small-link {
       display: inline-flex; align-items: center; justify-content: center;
-      min-height: 32px; border-bottom: 1px solid #b58a46;
-      font: italic 12px/1.4 var(--f-display); text-decoration: none; color: var(--wine);
+      min-height: 34px; border-bottom: 1px solid #b58a46;
+      font: italic 600 13.5px/1.4 var(--f-display); text-decoration: none; color: var(--wine);
     }
 
     /* =====================================================
-       6. OUR STORY — A BLESSED UNION (4 CHAPTERS + 4 PHOTOS)
+       6. A BLESSED UNION — FULL-WIDTH CARDED STORYTELLING (10px MARGIN)
     ===================================================== */
     .story.section {
       background:
         radial-gradient(ellipse at 48% 48%, #fffcf6 0, transparent 62%),
         linear-gradient(180deg, var(--pearl-cream), #f7eadd 46%, var(--pearl-cream));
-      padding: 36px 24px 32px;
+      padding: 36px 10px 32px;
+    }
+    .story-verse {
+      font: italic 500 15px/1.5 var(--f-display);
+      color: var(--ink);
+      max-width: 36ch;
+      margin: 0 auto 14px;
+    }
+    .story-card-shell {
+      width: 100%;
+      padding: 20px 12px 18px;
+      border-radius: 18px;
+      background: rgba(255, 250, 243, 0.9);
+      border: 1px solid var(--gold);
+      outline: 1px solid rgba(180, 139, 83, 0.34);
+      outline-offset: -6px;
+      box-shadow: 0 12px 30px rgba(90, 28, 43, 0.08);
     }
     .story-chapter-tag {
-      font: 500 8.5px/1.6 var(--f-sans);
+      font: 600 9.5px/1.6 var(--f-sans);
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--gold);
-      margin-top: 12px;
     }
     .story-chapter-title {
-      font: 500 18px/1.35 var(--f-display);
+      font: 400 clamp(26px, 7vw, 32px)/1.18 var(--f-script);
       color: var(--wine);
       margin: 4px 0 6px;
     }
     .story-chapter-copy {
-      font: italic 13.5px/1.65 var(--f-display);
+      font: italic 500 15.5px/1.55 var(--f-display);
       color: var(--pearl-copy);
-      max-width: 34ch;
-      margin: 0 auto 14px;
-      min-height: 66px;
+      margin: 0 auto 16px;
+      min-height: 54px;
     }
 
     .story-photo-frame {
-      width: 92%;
-      max-width: 360px;
-      margin: 14px auto 16px;
+      width: 100%;
+      margin: 10px auto 14px;
       touch-action: pan-y pinch-zoom;
       cursor: pointer;
     }
     .story-photo-frame .couple-photo {
       display: block;
       width: 100%;
-      max-height: min(460px, 64svh);
+      max-height: min(470px, 64svh);
       object-fit: cover;
       object-position: center 20%;
       border-radius: 8px;
@@ -765,61 +710,43 @@
     }
 
     .story-thumbs {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin: 14px auto 12px;
+      display: flex; justify-content: center; gap: 10px; margin: 14px auto 12px;
     }
     .story-thumb {
-      width: 56px; height: 68px;
-      padding: 3px;
-      border-radius: 6px;
-      border: 1px solid #ceb497;
-      background: #fff8ef;
-      cursor: pointer;
-      opacity: 0.65;
-      transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
+      width: 60px; height: 72px; padding: 3px; border-radius: 6px;
+      border: 1px solid #ceb497; background: #fff8ef; cursor: pointer;
+      opacity: 0.65; transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
     }
     .story-thumb.active {
-      opacity: 1;
-      border-color: var(--wine);
-      transform: translateY(-3px);
+      opacity: 1; border-color: var(--wine); transform: translateY(-3px);
       box-shadow: 0 6px 14px rgba(112, 45, 61, 0.16);
     }
-    .story-thumb img {
-      width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 3px; display: block;
-    }
+    .story-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 3px; display: block; }
 
-    .story-nav-row {
-      display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 4px;
-    }
+    .story-nav-row { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 4px; }
     .story-arrow {
       border: 1px solid var(--line); background: #fff9f3; color: var(--wine);
-      width: 34px; height: 34px; border-radius: 50%; font: 16px Georgia;
+      width: 36px; height: 36px; border-radius: 50%; font: 18px Georgia;
     }
 
     /* =====================================================
-       7. VENUE & THANK YOU FINALE
+       7. VENUE & THANK YOU FINALE (10px MARGIN, ELDER-READABLE)
     ===================================================== */
     .crest-section.section {
       background:
         radial-gradient(ellipse at 50% 12%, #fffcf7 0, transparent 48%),
         linear-gradient(180deg, var(--pearl-cream) 0%, var(--pearl-rose) 88%, var(--pearl-rose) 100%);
-      padding: 40px 18px 28px;
+      padding: 40px 10px 28px;
     }
     .crest-panel {
       position: relative;
       margin-top: 42px;
-      padding: 64px 24px 72px;
+      padding: 64px 14px 72px;
       color: var(--pearl-copy);
     }
     .rsvp-crest {
-      position: absolute;
-      left: -3%;
-      width: 106%;
-      height: 124px;
-      object-fit: contain;
-      pointer-events: none;
+      position: absolute; left: -3%; width: 106%; height: 124px;
+      object-fit: contain; pointer-events: none;
       animation: pearl-floral-breathe 8.5s ease-in-out infinite;
     }
     .crest-top { top: -52px; }
@@ -828,34 +755,26 @@
 
     .venue-btn-row {
       display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
-      margin: 18px 0 14px;
-      position: relative; z-index: 2;
+      margin: 18px 0 14px; position: relative; z-index: 2;
     }
     .pill-wine {
       display: inline-flex; align-items: center; justify-content: center;
-      min-height: 42px; padding: 8px 20px; border-radius: 24px;
+      min-height: 44px; padding: 8px 22px; border-radius: 24px;
       background: #753b49; color: #fff; border: 1px solid #753b49;
-      font: 500 10px/1.3 var(--f-sans); letter-spacing: 1.4px; text-transform: uppercase;
+      font: 600 10.5px/1.3 var(--f-sans); letter-spacing: 1.4px; text-transform: uppercase;
       text-decoration: none;
     }
     .pill-ghost { background: #fff9f3; color: var(--wine); border-color: var(--gold); }
 
     .simple-thankyou {
       background: var(--pearl-rose);
-      padding: 18px 25px max(56px, calc(env(safe-area-inset-bottom) + 46px));
+      padding: 18px 14px max(56px, calc(env(safe-area-inset-bottom) + 46px));
       text-align: center;
-      display: grid;
-      gap: 12px;
-      place-items: center;
-      color: var(--wine);
+      display: grid; gap: 12px; place-items: center; color: var(--wine);
     }
-    .simple-thankyou h2 {
-      font: 500 clamp(27px, 7.2vw, 34px)/1.15 var(--f-heading);
-      letter-spacing: 0.03em;
-      margin: 0;
-    }
+    .simple-thankyou h2 { margin: 0; }
     .simple-thankyou .thankyou-rings { width: 74px; height: auto; color: #9a723d; }
-    .simple-thankyou .thankyou-names { font: 400 29px/1.3 var(--f-script); color: var(--wine); }
+    .simple-thankyou .thankyou-names { font: 400 32px/1.3 var(--f-script); color: var(--wine); }
   </style>
 </head>
 <body class="opening-active">
@@ -887,7 +806,7 @@
 
     <main id="invitation">
       <!-- =================================================
-           1. HERO ARCH (PEARL-FLORAL-FRAME.WEBP)
+           1. HERO ARCH — BG READY FROM 0ms + LINE-BY-LINE REVEAL
       ================================================= -->
       <section class="hero pb-petal-stage" id="home">
         <div class="pb-petal-scene" aria-hidden="true">
@@ -897,29 +816,31 @@
         <div class="hero-petal-light hero-petal-light-right" aria-hidden="true"></div>
 
         <div class="hero-content">
-          <!-- Christian Dove & Covenant Rings Emblem (No Cross) -->
-          <div class="hero-anim ha-1">
-            <svg width="42" height="30" viewBox="0 0 64 48" fill="none" stroke="#9a723d" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:4px;">
+          <div class="line-crest">
+            <svg width="46" height="32" viewBox="0 0 64 48" fill="none" stroke="#9a723d" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:4px;">
               <path d="M16 32c9-2 14-9 14-18 4 4 10 6 17 5-4 5-7 9-7 13-6 3-15 4-24 0z"/>
               <path d="M19 24c-4-4-7-9-8-14 6 2 10 5 13 11"/>
               <circle cx="27" cy="40" r="4.8"/><circle cx="35" cy="40" r="4.8"/>
             </svg>
-            <p class="eyebrow">Requesting the Honour of Your Presence</p>
           </div>
 
-          <h1 class="hero-anim ha-2">
-            <span>Bairapaka Sony</span>
-            <i>&amp;</i>
-            <span class="groom-surname">Sangi</span>
-            <span class="groom-given">Surya Deva</span>
+          <p class="eyebrow line-honour">Requesting the Honour of Your Presence</p>
+
+          <h1>
+            <span class="line-bride">Bairapaka Sony</span>
+            <i class="line-amp">&amp;</i>
+            <span class="line-groom">
+              <span class="groom-surname">Sangi</span>
+              <span class="groom-given">Surya Deva</span>
+            </span>
           </h1>
 
-          <p class="hero-invite hero-anim ha-3">Two Families United in Love, Faith &amp; Blessings</p>
-          <div class="hero-anim ha-4">
+          <p class="hero-invite line-bless">Two Families United in Love, Faith &amp; Blessings</p>
+          <div class="line-date">
             <p class="date">11 December 2026</p>
             <p class="location">Sai Ram Convention · Jangaon</p>
           </div>
-          <a class="scroll-cue hero-anim ha-5" href="#save-the-date" aria-label="Scroll down">
+          <a class="scroll-cue line-scroll" href="#save-the-date" aria-label="Scroll down">
             <span class="scroll-cue-label">Scroll Down</span>
             <span class="scroll-cue-arrow">⌄</span>
           </a>
@@ -937,8 +858,8 @@
         <div class="reveal">
           <p class="eyebrow">Save The Date</p>
           <h2 style="margin-bottom:4px;">Scratch to Reveal</h2>
-          <p style="font-style:italic; font-size:13px; color:var(--ink);">
-            Rub the gold foil below to uncover our auspicious wedding date.
+          <p style="font:italic 500 15px/1.5 var(--f-display); color:var(--ink);">
+            Gently rub the gold foil to reveal our special day.
           </p>
         </div>
 
@@ -947,7 +868,7 @@
             <div class="scratch-under-date">11 December 2026</div>
             <div class="scratch-under-time">Friday · 11:30 AM Onwards</div>
             <div class="scratch-under-place">Sai Ram Convention · Jangaon</div>
-            <canvas id="scratchCanvas" width="248" height="124"></canvas>
+            <canvas id="scratchCanvas" width="268" height="128"></canvas>
           </div>
 
           <div class="scratch-actions">
@@ -1001,7 +922,7 @@
           <div class="welcome-rule" aria-hidden="true"><span></span></div>
 
           <p class="welcome-intro-italic">
-            With grateful hearts, we invite you to celebrate the sacred union of our beloved children.
+            With joy, we invite you to celebrate the union of our children.
           </p>
 
           <div class="family-names">
@@ -1016,7 +937,7 @@
           </div>
 
           <p class="welcome-message">
-            “No family celebration is complete without the love, prayers, and presence of our dear relatives and elders. We wholeheartedly invite you to grace this occasion and bless our children as they begin their new life together.”
+            “Your love, prayers, and presence mean the world to us. Please join us and bless our children as they begin their new life together.”
           </p>
         </div>
       </section>
@@ -1050,7 +971,7 @@
               <time>09 Dec 2026</time>
               <h3>Haldi Ceremony</h3>
               <p>
-                Bride’s Haldi · 3:00 PM (Bairapaka Residence)<br/>Groom’s Haldi · 6:00 PM (Sangi Residence)<br/>Bless Sony &amp; Surya Deva with turmeric, prayers, and song at our family homes.
+                Bride · 3:00 PM (Bairapaka Home)<br/>Groom · 6:00 PM (Sangi Home)<br/>Please join us with turmeric, prayers, and joy.
               </p>
             </li>
 
@@ -1063,7 +984,7 @@
               <time>11 Dec 2026 · 11:30 AM</time>
               <h3>Marriage Ceremony</h3>
               <p>
-                Join us in prayer as our children unite in holy matrimony before God and loved ones at Sai Ram Convention, Srinagar Colony, Jangaon.
+                Join us in prayer as our children unite before God at Sai Ram Convention, Jangaon.
               </p>
               <a class="small-link" href="https://maps.app.goo.gl/v2XboDd1RbzJt5Vi9" target="_blank" rel="noopener">Open in maps</a>
             </li>
@@ -1077,7 +998,7 @@
               <time>11 Dec 2026 · Following</time>
               <h3>Wedding Feast</h3>
               <p>
-                Share a warm meal and joyful fellowship with both our families following the ceremony at Sai Ram Convention.
+                Please stay and share a warm meal with both our families.
               </p>
             </li>
           </ol>
@@ -1085,7 +1006,7 @@
       </section>
 
       <!-- =================================================
-           6. OUR STORY — A BLESSED UNION (4 CHAPTERS + 4 PHOTOS)
+           6. A BLESSED UNION — CARDED STORYTELLING (10px MARGIN)
       ================================================= -->
       <section class="story section pb-petal-stage" id="story">
         <div class="pb-petal-scene" aria-hidden="true">
@@ -1093,31 +1014,33 @@
         </div>
 
         <h2 class="reveal">A Blessed Union</h2>
-        <p style="font-style:italic; font-size:13px; color:var(--ink); max-width:34ch; margin:0 auto 6px;">
+        <p class="story-verse">
           “Therefore what God has joined together, let no one separate.” — Mark 10:9
         </p>
 
-        <div class="story-chapter-tag" id="storyChapterTag">Chapter I of IV</div>
-        <h3 class="story-chapter-title" id="storyChapterTitle">Two Families, One Prayer</h3>
-        <p class="story-chapter-copy" id="storyChapterCopy">
-          Every parent prays for a companion who brings grace, kindness, and faith into their child’s life. When our two families came together, we knew God had answered those prayers.
-        </p>
+        <div class="story-card-shell reveal">
+          <div class="story-chapter-tag" id="storyChapterTag">Chapter I of IV</div>
+          <h3 class="story-chapter-title" id="storyChapterTitle">Two Families, One Prayer</h3>
+          <p class="story-chapter-copy" id="storyChapterCopy">
+            Every parent prays for a loving partner for their child. When our families met, we knew God had blessed their bond.
+          </p>
 
-        <div class="story-photo-frame reveal" id="pearlStoryPhoto" data-story-gesture tabindex="0" aria-label="Swipe or tap to browse our 4 story chapters">
-          <img class="couple-photo" id="storyMainImg" src="photos/photo-1.jpg" alt="Bairapaka Sony and Sangi Surya Deva" onclick="stepStory(1)" />
-        </div>
+          <div class="story-photo-frame" id="pearlStoryPhoto" data-story-gesture tabindex="0" aria-label="Swipe or tap to browse our 4 story chapters">
+            <img class="couple-photo" id="storyMainImg" src="photos/photo-1.jpg" alt="Bairapaka Sony and Sangi Surya Deva" onclick="stepStory(1)" />
+          </div>
 
-        <div class="story-thumbs" role="tablist" aria-label="Story chapters">
-          <button class="story-thumb active" type="button" onclick="setStory(0)" aria-label="Chapter 1"><img src="photos/photo-1.jpg" alt="" /></button>
-          <button class="story-thumb" type="button" onclick="setStory(1)" aria-label="Chapter 2"><img src="photos/photo-2.jpg" alt="" /></button>
-          <button class="story-thumb" type="button" onclick="setStory(2)" aria-label="Chapter 3"><img src="photos/photo-3.jpg" alt="" /></button>
-          <button class="story-thumb" type="button" onclick="setStory(3)" aria-label="Chapter 4"><img src="photos/photo-4.jpg" alt="" /></button>
-        </div>
+          <div class="story-thumbs" role="tablist" aria-label="Story chapters">
+            <button class="story-thumb active" type="button" onclick="setStory(0)" aria-label="Chapter 1"><img src="photos/photo-1.jpg" alt="" /></button>
+            <button class="story-thumb" type="button" onclick="setStory(1)" aria-label="Chapter 2"><img src="photos/photo-2.jpg" alt="" /></button>
+            <button class="story-thumb" type="button" onclick="setStory(2)" aria-label="Chapter 3"><img src="photos/photo-3.jpg" alt="" /></button>
+            <button class="story-thumb" type="button" onclick="setStory(3)" aria-label="Chapter 4"><img src="photos/photo-4.jpg" alt="" /></button>
+          </div>
 
-        <div class="story-nav-row">
-          <button class="story-arrow" type="button" onclick="stepStory(-1)" aria-label="Previous chapter">‹</button>
-          <span class="eyebrow" style="color:#7c5e52;">Swipe or Tap Portrait</span>
-          <button class="story-arrow" type="button" onclick="stepStory(1)" aria-label="Next chapter">›</button>
+          <div class="story-nav-row">
+            <button class="story-arrow" type="button" onclick="stepStory(-1)" aria-label="Previous chapter">‹</button>
+            <span class="eyebrow" style="color:#7c5e52;">Swipe or Tap Portrait</span>
+            <button class="story-arrow" type="button" onclick="stepStory(1)" aria-label="Next chapter">›</button>
+          </div>
         </div>
       </section>
 
@@ -1133,8 +1056,8 @@
           <img class="rsvp-crest crest-top" src="assets/floral-crest.webp" alt="" />
 
           <p class="eyebrow">Venue &amp; Directions</p>
-          <h2 style="margin-top:6px;">Sai Ram Convention</h2>
-          <p style="font-size:14px; color:var(--pearl-copy); margin-bottom:6px;">
+          <h2 class="venue-heading" style="margin-top:6px;">Sai Ram Convention</h2>
+          <p style="font:500 15.5px/1.5 var(--f-display); color:var(--pearl-copy); margin-bottom:6px;">
             Srinagar Colony, Jangaon, Telangana 506167
           </p>
 
@@ -1143,8 +1066,8 @@
             <button class="pill-wine pill-ghost" type="button" onclick="copyVenue(this)">Copy Address</button>
           </div>
 
-          <p style="font-style:italic; font-size:13.5px; color:var(--pearl-copy); max-width:34ch; margin:12px auto 0; position:relative; z-index:2;">
-            “Your presence at the marriage and fellowship feast will be the greatest blessing to our children and an honour to both our families. Please treat this as our personal invitation.”
+          <p style="font:italic 500 15px/1.55 var(--f-display); color:var(--pearl-copy); max-width:34ch; margin:12px auto 0; position:relative; z-index:2;">
+            “Your presence is our greatest blessing and an honour to both families. Please treat this as our personal invitation.”
           </p>
 
           <img class="rsvp-crest crest-bottom" src="assets/floral-crest.webp" alt="" />
@@ -1187,7 +1110,7 @@
         setTimeout(() => r.remove(), 750);
       });
 
-      /* 2. PEARL WAX SEAL VIDEO + GOLDEN BLOOM ENTRANCE ANIMATION */
+      /* 2. PEARL WAX SEAL VIDEO + LINE-BY-LINE HERO REVEAL */
       const overlay = document.getElementById('envelopeOverlay');
       const sealVideo = document.getElementById('sealVideo');
       let opened = false;
@@ -1199,7 +1122,7 @@
           overlay.classList.add('done');
           document.body.classList.remove('opening-active');
           document.body.classList.add('invite-revealed');
-        }, 380);
+        }, 320);
       }
 
       window.openEnvelope = () => {
@@ -1213,7 +1136,7 @@
         if (p && p.catch) {
           p.catch(() => {
             fallbackTriggered = true;
-            setTimeout(finishOpening, 1250);
+            setTimeout(finishOpening, 1200);
           });
         }
 
@@ -1241,14 +1164,13 @@
         sCtx.fillStyle = grad;
         sCtx.fillRect(0, 0, w, h);
 
-        // Subtle brushed foil lines
         sCtx.strokeStyle = 'rgba(255, 250, 232, 0.25)';
         sCtx.lineWidth = 1;
         for (let y = 4; y < h; y += 6) {
           sCtx.beginPath(); sCtx.moveTo(0, y); sCtx.lineTo(w, y); sCtx.stroke();
         }
         sCtx.fillStyle = '#5c3d15';
-        sCtx.font = '600 10px Montserrat, sans-serif';
+        sCtx.font = '600 10.5px Montserrat, sans-serif';
         sCtx.textAlign = 'center';
         sCtx.fillText('SCRATCH HERE TO REVEAL', w / 2, h / 2 + 4);
       }
@@ -1338,25 +1260,25 @@
         {
           tag: 'Chapter I of IV',
           title: 'Two Families, One Prayer',
-          copy: 'Every parent prays for a companion who brings grace, kindness, and faith into their child’s life. When our two families came together, we knew God had answered those prayers.',
+          copy: 'Every parent prays for a loving partner for their child. When our families met, we knew God had blessed their bond.',
           src: 'photos/photo-1.jpg'
         },
         {
           tag: 'Chapter II of IV',
-          title: 'Sealed With Elders’ Blessings',
-          copy: 'Surrounded by grandparents, relatives, and loved ones, Sony and Surya Deva exchanged rings—a sacred covenant built on family values, respect, and lifelong devotion.',
+          title: 'Elders’ Blessings',
+          copy: 'With the prayers of grandparents and loved ones, Sony and Surya Deva exchanged rings—a promise of faith and devotion.',
           src: 'photos/photo-2.jpg'
         },
         {
           tag: 'Chapter III of IV',
-          title: 'Preparing Our Homes in Joy',
-          copy: 'From the golden glow of Haldi in our courtyards to the solemn vows at the altar, our hearts overflow with gratitude as our households prepare to celebrate this milestone.',
+          title: 'Homes Filled With Joy',
+          copy: 'From golden Haldi moments at home to sacred vows at the altar, our hearts overflow with gratitude.',
           src: 'photos/photo-3.jpg'
         },
         {
           tag: 'Chapter IV of IV',
-          title: 'Awaiting Your Presence in Jangaon',
-          copy: 'As December 11th draws near, both our families eagerly await welcoming you with open arms to bless the couple and share in our happiness.',
+          title: 'Waiting to Welcome You',
+          copy: 'On December 11th in Jangaon, both our families look forward to welcoming you with warm smiles and open arms.',
           src: 'photos/photo-4.jpg'
         }
       ];
